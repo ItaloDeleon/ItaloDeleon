@@ -38,7 +38,7 @@ Meu objetivo é evoluir constantemente como desenvolvedor, construindo projetos 
     align="left"
     alt="GitHub"
     title="GitHub"
-    width="30px"
+    width="40px"
     src="https://img.icons8.com/ios-glyphs/60/ffffff/github.png"
 />
   <img
