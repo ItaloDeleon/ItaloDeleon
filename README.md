@@ -39,6 +39,7 @@ Meu objetivo é evoluir constantemente como desenvolvedor, construindo projetos 
     title="GitHub"
     width="40px"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+    style="padding-right: 10px; filter: invert(1);"
   />
   <img
     alt="VS Code"
