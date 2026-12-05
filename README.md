@@ -1,4 +1,4 @@
-# Olá! Meu nome Italo Deleon
+# Olá! Meu nome Italo Deleon 👋
 
 **`Java Developer em Formação`**
 
