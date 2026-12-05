@@ -90,6 +90,11 @@ Aqui compartilho meus exercícios, estudos e projetos desenvolvidos durante minh
       alt="GitHub"
     />
   </a>
+  <a href="https://www.linkedin.com/in/italodeleon/" target="_blank">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
+      alt="LinkedIn"
+    />
 </p>
 
 ---
