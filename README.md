@@ -82,7 +82,7 @@ Aqui compartilho meus exercícios, estudos e projetos desenvolvidos durante minh
   />
   <img
     height="180em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=tokyonight&layout=compact&langs_count=6&locale=pt-br"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItaloDeleon&theme=tokyonight&layout=compact&langs_count=6&locale=pt-br"
   />
 </p>
 
