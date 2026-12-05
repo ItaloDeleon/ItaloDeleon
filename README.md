@@ -46,6 +46,14 @@ Meu objetivo é evoluir constantemente como desenvolvedor, construindo projetos 
     width="40px"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
   />
+  <img
+    align="left"
+    alt="IntelliJ IDEA"
+    title="IntelliJ IDEA"
+    width="40px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg"
+/>
 </p>
 
 ---
