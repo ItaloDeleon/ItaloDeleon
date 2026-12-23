@@ -51,13 +51,13 @@ Neste perfil compartilho meus exercícios, estudos e projetos desenvolvidos dura
 ### 🎯 Objetivos de aprendizado
 
 - ✅ Consolidar os fundamentos de Java.
-- [ ] Aprofundar meus conhecimentos em Programação Orientada a Objetos.
-- [ ] Estudar estruturas de dados e algoritmos.
-- [ ] Aprender SQL e PostgreSQL.
-- [ ] Desenvolver APIs REST com Spring Boot.
-- [ ] Aprender JPA e Hibernate.
-- [ ] Estudar testes automatizados.
-- [ ] Desenvolver projetos Backend completos.
+- ⬜ Aprofundar meus conhecimentos em Programação Orientada a Objetos.
+- ⬜ Estudar estruturas de dados e algoritmos.
+- ⬜ Aprender SQL e PostgreSQL.
+- ⬜ Desenvolver APIs REST com Spring Boot.
+- ⬜ Aprender JPA e Hibernate.
+- ⬜ Estudar testes automatizados.
+- ⬜ Desenvolver projetos Backend completos.
 
 ---
 
