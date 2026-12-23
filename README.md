@@ -50,7 +50,7 @@ Neste perfil compartilho meus exercícios, estudos e projetos desenvolvidos dura
 
 ### 🎯 Objetivos de aprendizado
 
-- [ ] Consolidar os fundamentos de Java.
+- [x] Consolidar os fundamentos de Java.
 - [ ] Aprofundar meus conhecimentos em Programação Orientada a Objetos.
 - [ ] Estudar estruturas de dados e algoritmos.
 - [ ] Aprender SQL e PostgreSQL.
